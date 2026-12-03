@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yaakov Clenman</title>
+  <meta name="description" content="Yaakov Clenman — optical engineer and physicist working on neuro and bioimaging, microscopes and lab automation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #5f6670;
+      --link: #1772d0;
+      --link-hover: #f09228;
+      --rule: #e6e8eb;
+      --tile-a: #0f2a3d;
+      --tile-b: #1d5f7a;
+      --tile-text: #d9f1ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #111418;
+        --text: #e6e8eb;
+        --muted: #9aa3ad;
+        --link: #6cb4ff;
+        --link-hover: #ffb35c;
+        --rule: #262b31;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #111418;
+      --text: #e6e8eb;
+      --muted: #9aa3ad;
+      --link: #6cb4ff;
+      --link-hover: #ffb35c;
+      --rule: #262b31;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Lato", Verdana, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus { color: var(--link-hover); }
+    main { max-width: 820px; margin: 0 auto; padding: 40px 16px 56px; }
+
+    /* Header */
+    .intro { display: flex; gap: 32px; align-items: center; }
+    .intro-text { flex: 1; min-width: 0; }
+    h1 { font-size: 32px; font-weight: 400; margin: 0 0 6px; }
+    .role { margin: 0 0 10px; font-size: 15px; }
+    .creds { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .links a { white-space: nowrap; }
+    .links .sep { color: var(--muted); margin: 0 6px; }
+    .photo {
+      width: 200px; height: 200px; flex: none;
+      border-radius: 50%; object-fit: cover;
+      background: linear-gradient(135deg, var(--tile-a), var(--tile-b));
+      display: flex; align-items: center; justify-content: center;
+      color: var(--tile-text); font-size: 56px; letter-spacing: 2px;
+    }
+
+    h2 { font-size: 22px; font-weight: 400; margin: 44px 0 14px; }
+    p { margin: 0 0 12px; }
+
+    /* Entries: thumbnail + text, like a publication list */
+    .entry { display: flex; gap: 22px; padding: 16px 0; border-top: 1px solid var(--rule); }
+    .entry:first-of-type { border-top: none; }
+    .thumb {
+      width: 180px; height: 120px; flex: none; border-radius: 6px; overflow: hidden;
+      background: linear-gradient(135deg, var(--tile-a), var(--tile-b));
+      display: flex; align-items: center; justify-content: center;
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb .label {
+      color: var(--tile-text); font-family: Consolas, "Courier New", monospace;
+      font-size: 13px; text-align: center; padding: 0 10px; opacity: .9;
+    }
+    .entry-body { flex: 1; min-width: 0; }
+    .title { font-weight: 700; font-size: 15.5px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .authors { font-size: 14px; }
+    .authors b { font-weight: 700; }
+    .desc { margin-top: 6px; }
+    .entry-links { font-size: 14px; margin-top: 4px; }
+
+    /* Background list */
+    .cv { list-style: none; padding: 0; margin: 0; }
+    .cv li { display: flex; gap: 16px; padding: 7px 0; border-top: 1px solid var(--rule); }
+    .cv li:first-child { border-top: none; }
+    .cv .when { width: 130px; flex: none; color: var(--muted); font-size: 14px; }
+
+    footer { margin-top: 48px; color: var(--muted); font-size: 13px; text-align: right; }
+
+    @media (max-width: 640px) {
+      .intro { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+      .photo { width: 140px; height: 140px; font-size: 40px; }
+      .entry { flex-direction: column; gap: 12px; }
+      .thumb { width: 100%; height: 180px; }
+      .cv li { flex-direction: column; gap: 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h1>Yaakov Clenman</h1>
+      <p class="role">Optical Engineer · Neuro &amp; Bioimaging</p>
+      <p class="creds">
+        Microscopes, biophysics &amp; automation<br>
+        B.S. Physics, Queens College (CUNY)<br>
+        San Francisco, CA
+      </p>
+      <div class="links">
+        <a href="mailto:y2clen@gmail.com">Email</a><span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/yaakov-clenman-023a17450/">LinkedIn</a><span class="sep">|</span>
+        <a href="https://github.com/yclen">GitHub</a><span class="sep">|</span>
+        <a href="https://doi.org/10.1038/s41467-026-78668-6">Paper</a>
+      </div>
+    </div>
+    <!-- Replace with images/profile.jpg once added; the initials show until then. -->
+    <img class="photo" src="images/profile.jpg" alt="Yaakov Clenman"
+         onerror="this.outerHTML='<div class=&quot;photo&quot; aria-label=&quot;Yaakov Clenman&quot;>YC</div>'">
+  </section>
+
+  <h2>About</h2>
+  <p>
+    Physicist and engineer building theoretical models and experimental systems. At Princeton, I learned
+    to apply the tools of physics to answer questions in biology. In the Gregor Lab, postdoc
+    <a href="https://kdizon.github.io/">Kevin Keomanee-Dizon</a> and I built a high-speed volumetric
+    imaging system for studying the development of fruit fly embryos. At Triplet Imaging, we're developing
+    a new multiphoton approach to imaging neural activity. I'm interested in the intersection of physics,
+    neuroscience and automation.
+  </p>
+
+  <h2>Background</h2>
+  <ul class="cv">
+    <li><span class="when">2025 – present</span><span><b>Optical Engineer</b>, Triplet Imaging. Optical systems and automated spectroscopy experiments for a neuroimaging startup.</span></li>
+    <li><span class="when">2024 – 2025</span><span><b>Robotics &amp; Automation Engineer</b>, Everwood LLC. Automated production systems.</span></li>
+    <li><span class="when">2024 – 2025</span><span><b>Physics PhD program (Biophysics)</b>, University of Maryland. Left to pursue hands-on engineering.</span></li>
+    <li><span class="when">2022 – 2024</span><span><b>Research Assistant</b>, Gregor Lab, Department of Physics, Princeton University.</span></li>
+    <li><span class="when">2022, 2023</span><span><b>Physics of Life Summer School</b>, Center for the Physics of Biological Function, Princeton.</span></li>
+    <li><span class="when">2021, 2024</span><span><b>Undergraduate Researcher</b>, Queens College. Theoretical cosmology; computational electrodynamics.</span></li>
+    <li><span class="when">2019 – 2024</span><span><b>B.S. Physics</b>, Queens College, CUNY. Departmental honors.</span></li>
+  </ul>
+
+  <h2>Publication</h2>
+  <div class="entry">
+    <div class="thumb"><span class="label">two-photon<br>oblique plane<br>microscopy</span></div>
+    <div class="entry-body">
+      <a class="title" href="https://doi.org/10.1038/s41467-026-78668-6">Depth-enhanced molecular imaging with two-photon oblique plane microscopy</a>
+      <div class="authors">K Keomanee-Dizon, <b>Y Clenman</b>, A Duran, S Ryabichko, P Hansen, T Borjigin, R Thornton, JT Toettcher, HM McNamara</div>
+      <div class="meta"><em>Nature Communications</em> 17, 11798 (2026) · <a href="https://arxiv.org/abs/2511.09462">arXiv:2511.09462</a></div>
+      <p class="desc">A light-sheet microscope that uses two-photon excitation to image fast subcellular and single-molecule dynamics deep inside living embryos. I built the wide-field detection path, the acousto-optic tunable filter and the piezo-driven objective stage, and wrote the volumetric reconstruction software.</p>
+    </div>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="thumb"><span class="label">OPM volume<br>reconstruction<br>· CUDA ·</span></div>
+    <div class="entry-body">
+      <a class="title" href="https://github.com/yclen/OPM-data-Reconstruction-GUI">OPM Data Reconstruction GUI</a>
+      <div class="meta">Python · GPU (CUDA)</div>
+      <p class="desc">Desktop app that turns raw oblique plane microscope image stacks into corrected 3D volumes, with GPU acceleration so large datasets reconstruct in minutes.</p>
+      <div class="entry-links"><a href="https://github.com/yclen/OPM-data-Reconstruction-GUI">code</a></div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><a href="https://yclen.github.io/zebrafish-brain-viewer/"><img src="images/zebrafish.jpg" alt="Top-down view of the larval zebrafish brain, colored by region"></a></div>
+    <div class="entry-body">
+      <a class="title" href="https://yclen.github.io/zebrafish-brain-viewer/">Zebrafish Brain Viewer</a>
+      <div class="meta">JavaScript · three.js</div>
+      <p class="desc">Interactive 3D map of the larval zebrafish brain built on the mapZebrain atlas. Click any of its 112 regions to see what it does, in plain language.</p>
+      <div class="entry-links"><a href="https://yclen.github.io/zebrafish-brain-viewer/">open it</a> · <a href="https://github.com/yclen/zebrafish-brain-viewer">code</a></div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><span class="label">gaussian splat<br>viewer</span></div>
+    <div class="entry-body">
+      <a class="title" href="https://github.com/yclen/splat-viewer">Splat Viewer</a>
+      <div class="meta">JavaScript · three.js · Spark</div>
+      <p class="desc">Browser viewer for Gaussian splat 3D scans, with orbit and fly cameras and a walk mode where a character explores the scan with gravity and collisions.</p>
+      <div class="entry-links"><a href="https://github.com/yclen/splat-viewer">code</a></div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><span class="label">CNC router<br>controller<br>· Arduino ·</span></div>
+    <div class="entry-body">
+      <a class="title" href="https://github.com/yclen/new_router">Wood Router Automation</a>
+      <div class="meta">C++ · Arduino / ESP32 · Everwood LLC</div>
+      <p class="desc">Control code for an automated wood-routing machine on a production line, coordinating stepper motors, servos and pneumatic cylinders on custom 3D-printed hardware.</p>
+      <div class="entry-links"><a href="https://github.com/yclen/new_router">code</a></div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><a href="https://yclen.github.io/mod-prime/"><img src="images/mod-prime.png" alt="Example plots of functions reduced mod a prime"></a></div>
+    <div class="entry-body">
+      <a class="title" href="https://yclen.github.io/mod-prime/">Mod Prime</a>
+      <div class="meta">JavaScript · number theory</div>
+      <p class="desc">Plot any function f(x) mod p and step through the first 10,000 primes to watch structure appear and disappear, with a write-up of the patterns it reveals.</p>
+      <div class="entry-links"><a href="https://yclen.github.io/mod-prime/">open it</a> · <a href="https://github.com/yclen/mod-prime">code</a></div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><a href="https://yclen.github.io/map-factory/"><img src="images/map-factory.jpg" alt="Factory Conquest game map"></a></div>
+    <div class="entry-body">
+      <a class="title" href="https://yclen.github.io/map-factory/">Factory Conquest</a>
+      <div class="meta">JavaScript · browser game</div>
+      <p class="desc">A factory-building strategy game played from a map view on a procedurally generated world, with its own solar system to expand into.</p>
+      <div class="entry-links"><a href="https://yclen.github.io/map-factory/">play</a> · <a href="https://github.com/yclen/map-factory">code</a></div>
+    </div>
+  </div>
+
+  <footer>Layout inspired by <a href="https://jonbarron.info/">Jon Barron's</a> academic site template.</footer>
+</main>
+</body>
+</html>
